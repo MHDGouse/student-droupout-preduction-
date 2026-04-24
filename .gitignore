@@ -1,0 +1,175 @@
+##############################################
+# ROOT .gitignore
+# Covers: Python Backend (FastAPI) + Next.js Frontend
+##############################################
+
+# ─────────────────────────────────────────────
+# OPERATING SYSTEM
+# ─────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ─────────────────────────────────────────────
+# EDITOR / IDE
+# ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-workspace
+
+# ─────────────────────────────────────────────
+# PYTHON (Backend)
+# ─────────────────────────────────────────────
+
+# Virtual environments
+backend/venv/
+backend/.venv/
+backend/env/
+backend/.env/
+venv/
+.venv/
+
+# Compiled Python files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+*.whl
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+nosetests.xml
+coverage.xml
+*.cover
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# ─────────────────────────────────────────────
+# ML MODEL ARTIFACTS (large binary files)
+# Use Git LFS for these if you need to track them.
+# See: https://git-lfs.github.com/
+# ─────────────────────────────────────────────
+backend/model/artifacts/*.pkl
+backend/model/artifacts/*.h5
+backend/model/artifacts/*.joblib
+backend/model/artifacts/*.bin
+backend/model/artifacts/*.pt
+backend/model/artifacts/*.pth
+# Keep model_meta.json (small, useful metadata)
+!backend/model/artifacts/model_meta.json
+
+# ─────────────────────────────────────────────
+# DATA (large CSV/dataset files)
+# ─────────────────────────────────────────────
+data/*.csv
+data/*.xlsx
+data/*.parquet
+data/*.json
+# Keep the .gitkeep placeholder so the folder is tracked
+!data/.gitkeep
+
+# ─────────────────────────────────────────────
+# ENVIRONMENT VARIABLES
+# ─────────────────────────────────────────────
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+# Keep example env files
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# ─────────────────────────────────────────────
+# NEXT.JS (Frontend)
+# ─────────────────────────────────────────────
+
+# Dependencies
+frontend/node_modules/
+frontend/.pnp
+frontend/.pnp.js
+frontend/.yarn/install-state.gz
+
+# Next.js build output
+frontend/.next/
+frontend/out/
+
+# Production build
+frontend/build/
+
+# Storybook
+frontend/storybook-static/
+
+# Debug logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.pnpm-debug.log*
+
+# TypeScript
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+
+# Vercel
+frontend/.vercel/
+
+# Backup git repos (should never be committed)
+frontend/repo-backup.git/
+
+# ─────────────────────────────────────────────
+# LOGS
+# ─────────────────────────────────────────────
+logs/
+*.log
+*.log.*
+
+# ─────────────────────────────────────────────
+# CERTIFICATES & SECRETS
+# ─────────────────────────────────────────────
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# ─────────────────────────────────────────────
+# MISC
+# ─────────────────────────────────────────────
+.cache/
+tmp/
+temp/
